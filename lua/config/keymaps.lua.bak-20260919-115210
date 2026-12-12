@@ -1,0 +1,37 @@
+-- Açık dosyalar arasında geçiş
+vim.keymap.set("n", "<Tab>", "<cmd>bnext<cr>", {
+  silent = true,
+  desc = "Sonraki açık dosya",
+})
+
+vim.keymap.set("n", "<S-Tab>", "<cmd>bprevious<cr>", {
+  silent = true,
+  desc = "Önceki açık dosya",
+})
+
+-- Ekranı bölme
+vim.keymap.set("n", "<leader>sv", "<C-w>v", {
+  silent = true,
+  desc = "Dikey ekran böl",
+})
+
+vim.keymap.set("n", "<leader>sh", "<C-w>s", {
+  silent = true,
+  desc = "Yatay ekran böl",
+})
+
+vim.keymap.set("n", "<leader>sx", "<C-w>c", {
+  silent = true,
+  desc = "Aktif ekran bölümünü kapat",
+})
+
+vim.keymap.set("n", "<leader>se", "<C-w>=", {
+  silent = true,
+  desc = "Ekran bölümlerini eşitle",
+})
+
+-- Bölümler arasında geçiş
+vim.keymap.set("n", "<C-h>", "<C-w>h", { silent = true, desc = "Sol bölüme geç" })
+vim.keymap.set("n", "<C-j>", "<C-w>j", { silent = true, desc = "Alt bölüme geç" })
+vim.keymap.set("n", "<C-k>", "<C-w>k", { silent = true, desc = "Üst bölüme geç" })
+vim.keymap.set("n", "<C-l>", "<C-w>l", { silent = true, desc = "Sağ bölüme geç" })
